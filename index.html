@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kalin | Social</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            Kalin
+        </div>
+
+        <div class="search-box">
+            <span>⌕</span>
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search"
+            >
+        </div>
+
+        <nav class="nav-icons">
+
+            <button class="nav-btn active" data-page="home">
+                🏠
+            </button>
+
+            <button class="nav-btn" data-page="explore">
+                🔍
+            </button>
+
+            <button class="nav-btn" data-page="messages">
+                💬
+            </button>
+
+            <button id="notificationButton">
+                ♡
+            </button>
+
+            <button id="themeButton">
+                🌙
+            </button>
+
+            <div class="nav-profile">
+                K
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- ================= APP ================= -->
+
+    <main>
+
+
+        <!-- ================= HOME ================= -->
+
+        <section id="homePage" class="page active-page">
+
+            <div class="stories">
+
+                <div class="story">
+                    <div class="story-image">K</div>
+                    <p>Kalin</p>
+                </div>
+
+                <div class="story">
+                    <div class="story-image">A</div>
+                    <p>Alex</p>
+                </div>
+
+                <div class="story">
+                    <div class="story-image">S</div>
+                    <p>Sarah</p>
+                </div>
+
+                <div class="story">
+                    <div class="story-image">M</div>
+                    <p>Mike</p>
+                </div>
+
+                <div class="story">
+                    <div class="story-image">J</div>
+                    <p>James</p>
+                </div>
+
+            </div>
+
+
+            <div class="content">
+
+                <section class="feed" id="feed">
+
+
+                    <!-- POST 1 -->
+
+                    <article class="post">
+
+                        <div class="post-header">
+
+                            <div class="profile">
+                                K
+                            </div>
+
+                            <div class="user-info">
+                                <strong>Kalin</strong>
+                                <span>Today</span>
+                            </div>
+
+                            <button class="more-button">
+                                •••
+                            </button>
+
+                        </div>
+
+
+                        <div class="post-image">
+
+                            <img
+                                src="images/post1.jpg"
+                                alt="Kalin post"
+                            >
+
+                        </div>
+
+
+                        <div class="post-actions">
+
+                            <button class="like-button">
+                                ♡
+                            </button>
+
+                            <button class="comment-focus">
+                                💬
+                            </button>
+
+                            <button>
+                                ↗
+                            </button>
+
+                            <button class="save-button">
+                                ♧
+                            </button>
+
+                        </div>
+
+
+                        <div class="post-info">
+
+                            <strong>
+                                <span class="like-count">24</span>
+                                likes
+                            </strong>
+
+                            <p>
+                                <strong>Kalin</strong>
+                                My first project! 🚀
+                            </p>
+
+                            <div class="comment-box">
+
+                                <input
+                                    class="comment-input"
+                                    placeholder="Add a comment..."
+                                >
+
+                                <button class="comment-button">
+                                    Post
+                                </button>
+
+                            </div>
+
+                            <div class="comments-list"></div>
+
+                        </div>
+
+                    </article>
+
+
+
+                    <!-- POST 2 -->
+
+                    <article class="post">
+
+                        <div class="post-header">
+
+                            <div class="profile">
+                                A
+                            </div>
+
+                            <div class="user-info">
+                                <strong>Alex</strong>
+                                <span>Berlin</span>
+                            </div>
+
+                            <button class="more-button">
+                                •••
+                            </button>
+
+                        </div>
+
+
+                        <div class="post-image">
+
+                            <img
+                                src="images/post2.jpg"
+                                alt="Alex post"
+                            >
+
+                        </div>
+
+
+                        <div class="post-actions">
+
+                            <button class="like-button">
+                                ♡
+                            </button>
+
+                            <button class="comment-focus">
+                                💬
+                            </button>
+
+                            <button>
+                                ↗
+                            </button>
+
+                            <button class="save-button">
+                                ♧
+                            </button>
+
+                        </div>
+
+
+                        <div class="post-info">
+
+                            <strong>
+                                <span class="like-count">51</span>
+                                likes
+                            </strong>
+
+                            <p>
+                                <strong>Alex</strong>
+                                Beautiful day ☀️
+                            </p>
+
+                            <div class="comment-box">
+
+                                <input
+                                    class="comment-input"
+                                    placeholder="Add a comment..."
+                                >
+
+                                <button class="comment-button">
+                                    Post
+                                </button>
+
+                            </div>
+
+                            <div class="comments-list"></div>
+
+                        </div>
+
+                    </article>
+
+
+
+                    <!-- POST 3 -->
+
+                    <article class="post">
+
+                        <div class="post-header">
+
+                            <div class="profile">
+                                S
+                            </div>
+
+                            <div class="user-info">
+                                <strong>Sarah</strong>
+                                <span>Hamburg</span>
+                            </div>
+
+                            <button class="more-button">
+                                •••
+                            </button>
+
+                        </div>
+
+
+                        <div class="post-image">
+
+                            <img
+                                src="images/post3.jpg"
+                                alt="Sarah post"
+                            >
+
+                        </div>
+
+
+                        <div class="post-actions">
+
+                            <button class="like-button">
+                                ♡
+                            </button>
+
+                            <button class="comment-focus">
+                                💬
+                            </button>
+
+                            <button>
+                                ↗
+                            </button>
+
+                            <button class="save-button">
+                                ♧
+                            </button>
+
+                        </div>
+
+
+                        <div class="post-info">
+
+                            <strong>
+                                <span class="like-count">87</span>
+                                likes
+                            </strong>
+
+                            <p>
+                                <strong>Sarah</strong>
+                                Working on something new 💻
+                            </p>
+
+                            <div class="comment-box">
+
+                                <input
+                                    class="comment-input"
+                                    placeholder="Add a comment..."
+                                >
+
+                                <button class="comment-button">
+                                    Post
+                                </button>
+
+                            </div>
+
+                            <div class="comments-list"></div>
+
+                        </div>
+
+                    </article>
+
+                </section>
+
+
+                <!-- SIDEBAR -->
+
+                <aside class="sidebar">
+
+                    <div class="sidebar-profile">
+
+                        <div class="profile large">
+                            K
+                        </div>
+
+                        <div>
+                            <strong>Kalin</strong>
+                            <p>Developer</p>
+                        </div>
+
+                    </div>
+
+                    <h4>Suggestions for you</h4>
+
+                    <div class="suggestion">
+
+                        <div class="profile">
+                            A
+                        </div>
+
+                        <strong>Alex</strong>
+
+                        <button class="follow-button">
+                            Follow
+                        </button>
+
+                    </div>
+
+                    <div class="suggestion">
+
+                        <div class="profile">
+                            S
+                        </div>
+
+                        <strong>Sarah</strong>
+
+                        <button class="follow-button">
+                            Follow
+                        </button>
+
+                    </div>
+
+                    <div class="suggestion">
+
+                        <div class="profile">
+                            J
+                        </div>
+
+                        <strong>James</strong>
+
+                        <button class="follow-button">
+                            Follow
+                        </button>
+
+                    </div>
+
+                </aside>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= EXPLORE ================= -->
+
+        <section id="explorePage" class="page">
+
+            <div class="page-title">
+
+                <h1>Explore</h1>
+
+                <p>
+                    Discover new posts
+                </p>
+
+            </div>
+
+
+            <div class="explore-grid">
+
+                <div class="explore-item">
+                    <img src="images/post1.jpg">
+                </div>
+
+                <div class="explore-item">
+                    <img src="images/post2.jpg">
+                </div>
+
+                <div class="explore-item">
+                    <img src="images/post3.jpg">
+                </div>
+
+                <div class="explore-item">
+                    <img src="images/post2.jpg">
+                </div>
+
+                <div class="explore-item">
+                    <img src="images/post1.jpg">
+                </div>
+
+                <div class="explore-item">
+                    <img src="images/post3.jpg">
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= MESSAGES ================= -->
+
+        <section id="messagesPage" class="page">
+
+            <div class="messages-container">
+
+
+                <aside class="chat-list">
+
+                    <div class="messages-title">
+                        <h2>Messages</h2>
+                    </div>
+
+
+                    <div
+                        class="chat-user selected"
+                        data-user="Alex"
+                    >
+
+                        <div class="profile">
+                            A
+                        </div>
+
+                        <div>
+                            <strong>Alex</strong>
+                            <p>Hey! 👋</p>
+                        </div>
+
+                    </div>
+
+
+                    <div
+                        class="chat-user"
+                        data-user="Sarah"
+                    >
+
+                        <div class="profile">
+                            S
+                        </div>
+
+                        <div>
+                            <strong>Sarah</strong>
+                            <p>See you soon!</p>
+                        </div>
+
+                    </div>
+
+
+                    <div
+                        class="chat-user"
+                        data-user="Mike"
+                    >
+
+                        <div class="profile">
+                            M
+                        </div>
+
+                        <div>
+                            <strong>Mike</strong>
+                            <p>Nice project 🔥</p>
+                        </div>
+
+                    </div>
+
+                </aside>
+
+
+                <section class="chat-window">
+
+                    <div class="chat-header">
+
+                        <div class="profile">
+                            A
+                        </div>
+
+                        <strong id="chatName">
+                            Alex
+                        </strong>
+
+                    </div>
+
+
+                    <div
+                        class="chat-messages"
+                        id="chatMessages"
+                    >
+
+                        <div class="message received">
+                            Hey! 👋
+                        </div>
+
+                        <div class="message sent">
+                            Hey Alex! How are you?
+                        </div>
+
+                        <div class="message received">
+                            I'm good! Your project looks great 🔥
+                        </div>
+
+                    </div>
+
+
+                    <div class="message-input">
+
+                        <input
+                            id="messageInput"
+                            placeholder="Message..."
+                        >
+
+                        <button id="sendMessage">
+                            Send
+                        </button>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= PROFILE ================= -->
+
+        <section id="profilePage" class="page">
+
+            <div class="profile-page">
+
+                <div class="profile large">
+                    K
+                </div>
+
+                <div class="profile-info">
+
+                    <h1>Kalin</h1>
+
+                    <p>
+                        Developer • Student
+                    </p>
+
+                    <div class="profile-stats">
+
+                        <span>
+                            <strong>3</strong>
+                            Posts
+                        </span>
+
+                        <span>
+                            <strong>120</strong>
+                            Followers
+                        </span>
+
+                        <span>
+                            <strong>86</strong>
+                            Following
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <h2 class="my-posts-title">
+                My Posts
+            </h2>
+
+
+            <div class="profile-grid">
+
+                <img src="images/post1.jpg">
+
+                <img src="images/post2.jpg">
+
+                <img src="images/post3.jpg">
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= CREATE POST MODAL ================= -->
+
+    <div
+        class="modal"
+        id="createModal"
+    >
+
+        <div class="modal-content">
+
+            <button
+                class="close-modal"
+                id="closeModal"
+            >
+                ×
+            </button>
+
+            <h2>Create New Post</h2>
+
+            <input
+                type="file"
+                id="imageUpload"
+                accept="image/*"
+            >
+
+            <img
+                id="previewImage"
+                class="preview-image"
+            >
+
+            <textarea
+                id="postCaption"
+                placeholder="Write a caption..."
+            ></textarea>
+
+            <button
+                id="publishPost"
+                class="primary-button"
+            >
+                Publish
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================= CREATE BUTTON ================= -->
+
+    <button
+        class="create-button"
+        id="createButton"
+    >
+        +
+    </button>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
